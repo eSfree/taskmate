@@ -17,3 +17,9 @@ php artisan serve
 ```
 
 Buka `http://127.0.0.1:8000`. Aplikasi langsung menampilkan dashboard tanpa login.
+
+## Input Tugas
+<img width="1553" height="823" alt="image" src="https://github.com/user-attachments/assets/e36c41a5-a27e-45dd-83e6-958d9ac0febe" />
+
+## Berhasil Ditambahkan
+<img width="1553" height="1224" alt="image" src="https://github.com/user-attachments/assets/833c79c4-024d-463c-b420-ebbe4f241734" />
